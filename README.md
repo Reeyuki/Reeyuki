@@ -36,5 +36,4 @@ Software Engineer · Game Dev
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Reeyuki/Reeyuki/output/snake-dark.svg" alt="Snake animation" />
-
+<img src="./snake-dark.svg" alt="Snake animation" />
