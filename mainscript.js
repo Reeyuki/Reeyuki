@@ -393,13 +393,7 @@ document.getElementById("toggle-pipboy")?.addEventListener("click", () => {
 
   // typing tagline
   const tag = document.getElementById("typing-tagline");
-  const phrases = [
-    "i make games_",
-    "cozy tidy sims_",
-    "survival arenas_",
-    "browser OSes_",
-    "weird web stuff_",
-  ];
+  const phrases = ["i make games_", "frontend design", "browser OSes_"];
   if (tag && FX.on) {
     let pi = 0,
       ci = phrases[0].length,

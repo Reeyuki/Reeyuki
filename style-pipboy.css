@@ -167,7 +167,10 @@ a {
   color: var(--text);
   background: rgba(51, 255, 102, 0.04);
 }
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   color: var(--accent);
 }
 h2 {

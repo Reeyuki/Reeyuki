@@ -95,15 +95,9 @@
       content="/static/favicon/browserconfig.xml"
     />
     <meta name="author" content="Reeyuki" />
-    <meta
-      name="description"
-      content="reeyuki's little corner of the web. weird projects and other stuff."
-    />
+    <meta name="description" content="reeyuki's projects." />
     <meta property="og:title" content="reeyuki" />
-    <meta
-      property="og:description"
-      content="weird projects and other stuff i made."
-    />
+    <meta property="og:description" content="projects i made." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="/static/seo2.webp" />
     <meta property="og:image:width" content="1200" />
@@ -118,13 +112,19 @@
             "@type": "WebSite",
             "name": "Reeyuki",
             "url": "https://reeyuki.neocities.org",
-            "description": "reeyuki's little corner of the web. weird projects and other stuff."
+            "description": "reeyuki's projects."
           }
         ]
       }
     </script>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8d293c309a1b458ea3426b0b0e7a8cfe"}'></script><!-- End Cloudflare Web Analytics -->
-</head>
+    <!-- Cloudflare Web Analytics -->
+    <script
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "8d293c309a1b458ea3426b0b0e7a8cfe"}'
+    ></script>
+    <!-- End Cloudflare Web Analytics -->
+  </head>
   <body>
     <div id="xp-bar" aria-hidden="true"><div id="xp-fill"></div></div>
     <div id="scanlines" aria-hidden="true"></div>
@@ -274,7 +274,7 @@
       <main id="content">
         <header id="sec-top">
           <h2 class="page-kicker">
-            <span class="marquee-text">hi, i'm reeyuki!!</span>
+            <span class="marquee-text">hi, i'm reeyuki</span>
           </h2>
         </header>
 
@@ -440,8 +440,8 @@
                 </p>
                 <ul class="game-features">
                   <li>
-                    Crops, tiered animals (hens, cows, ducks, goats, sheep, pigs,
-                    bees) and a fishing river with a catch journal
+                    Crops, tiered animals (hens, cows, ducks, goats, sheep,
+                    pigs, bees) and a fishing river with a catch journal
                   </li>
                   <li>
                     Upgradable windmill, greenhouse and bakery, plus land
@@ -981,7 +981,11 @@
                 </button>
               </div>
               <div class="game-info">
-                <div class="game-name"><a href="https://reeyuki.github.io/VoxelScript">Voxelscript</a></div>
+                <div class="game-name">
+                  <a href="https://reeyuki.github.io/VoxelScript"
+                    >Voxelscript</a
+                  >
+                </div>
                 <p class="game-desc">
                   A single-file voxel scene renderer where an AI agent writes a
                   whole 3D world as one JSON file. Open it in the browser and
@@ -989,8 +993,8 @@
                 </p>
                 <ul class="game-features">
                   <li>
-                    Strict, engine-generated JSON schema and a skill file so
-                    any model can write scenes; the engine turns mistakes into
+                    Strict, engine-generated JSON schema and a skill file so any
+                    model can write scenes; the engine turns mistakes into
                     actionable warnings
                   </li>
                   <li>
@@ -999,8 +1003,8 @@
                     file with three.js
                   </li>
                   <li>
-                    Gallery of 15 scenes, each credited to the model that
-                    wrote it, with the prompt that produced it
+                    Gallery of 15 scenes, each credited to the model that wrote
+                    it, with the prompt that produced it
                   </li>
                 </ul>
                 <a
@@ -1228,7 +1232,9 @@
                 </button>
               </div>
               <div class="game-info">
-                <div class="game-name"><a href="#feral-harbor">Feral Harbor</a></div>
+                <div class="game-name">
+                  <a href="#feral-harbor">Feral Harbor</a>
+                </div>
                 <p class="game-desc">
                   A free first-person shooter in the rain. The machines of a
                   port have gone feral, and you are the one breacher sent in.
@@ -1256,6 +1262,96 @@
               </div>
             </div>
 
+            <div class="project-panel" id="panel-frickbears">
+              <div class="slideshow-wrapper" id="slideshow-frickbears">
+                <div class="slide active" data-index="0">
+                  <img
+                    src="/static/frickbears/hero.png"
+                    loading="lazy"
+                    alt="Frickbears Web &amp; Android Port"
+                    width="1920"
+                    height="1080"
+                  />
+                  <div class="slide-caption">
+                    <p>Frickbears Web &amp; Android Port</p>
+                  </div>
+                </div>
+                <div class="slide-dots" id="dots-frickbears">
+                  <div class="dot active" data-index="0"></div>
+                </div>
+                <button class="slide-nav prev-btn" data-target="frickbears">
+                  ◀
+                </button>
+                <button class="slide-nav next-btn" data-target="frickbears">
+                  &gt;
+                </button>
+              </div>
+              <div class="game-info">
+                <div class="game-name">
+                  <a href="#frickbears">Frickbears Web &amp; Android Port</a>
+                </div>
+                <p class="game-desc">
+                  A full browser and Android port of the 4 Layers Down update,
+                  with touch controls, version chooser, crash reporting, and
+                  extensive stability fixes for weak devices.
+                </p>
+                <ul class="game-features">
+                  <li>
+                    <strong>Version chooser:</strong> Latest (stable), Latest
+                    (faster, experimental YYC build), and Classic (pre-4 Layers
+                    Down). Choice is remembered per tab.
+                  </li>
+                  <li>
+                    <strong>Touch controls:</strong> Auto-detected on phones,
+                    tablets, and iPads. W/A/S/D pad, OK/Space, TURN/Shift,
+                    Light/Z, Fan/X, camera hotkeys 1-8, and Q/E/R. Toggleable
+                    with remembered preference.
+                  </li>
+                  <li>
+                    <strong>4 Layers Down update:</strong> Four new animatronics
+                    (DJ Music Man, Ralph, Foxy.EXE, Endoplush), skin modding
+                    support, and many new sounds, art, and concept art.
+                  </li>
+                  <li>
+                    <strong>Save data editor:</strong> View and edit saves,
+                    export a backup file, and import it again. Works with the
+                    in-game Export Save file.
+                  </li>
+                  <li>
+                    <strong>Graphics options:</strong> More quality settings,
+                    Potato mode auto-switch, lighter defaults on phones and
+                    tablets, and Ultra Potato mode for weak devices.
+                  </li>
+                  <li>
+                    <strong>Crash reporting:</strong> Automatic bug reporter
+                    with Copy error, Report on GitHub, and Reload buttons. Clear
+                    messages for old browsers and low-memory devices.
+                  </li>
+                  <li>
+                    <strong>Stability fixes:</strong> Fixed crashes in Maze
+                    minigame, 3D sign textures, Extras screens, Custom Night
+                    menu, Endless shop, and more. Shader loops, pointer lock,
+                    and audio issues resolved.
+                  </li>
+                  <li>
+                    <strong>Performance:</strong> Faster loading with retries
+                    and progress bar, less memory on 4 GB devices, smarter
+                    drawing order, and F8 performance overlay.
+                  </li>
+                  <li>
+                    <strong>Mobile fixes:</strong> Fredsweeper right-click
+                    latch, HIDE button, mod picker on mobile, moving platforms,
+                    and Endless midnight cutscene.
+                  </li>
+                </ul>
+                <a
+                  href="https://github.com/Reeyuki"
+                  class="play-btn"
+                  target="_blank"
+                  >&lt;/&gt; Source on GitHub</a
+                >
+              </div>
+            </div>
           </div>
         </section>
 
@@ -1443,7 +1539,12 @@
         if (!a) return;
         try {
           var host = location.hostname;
-          if (host && host !== "localhost" && host !== "127.0.0.1" && host !== "") {
+          if (
+            host &&
+            host !== "localhost" &&
+            host !== "127.0.0.1" &&
+            host !== ""
+          ) {
             a.href =
               "https://destroy.spritefusion.com/?url=" +
               encodeURIComponent(host);
