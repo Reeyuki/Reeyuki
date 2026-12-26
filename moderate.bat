@@ -106,7 +106,7 @@ except ImportError:  # Tkinter is bundled with official Python builds
     messagebox = None
     ttk = None
 
-DEFAULT_URL = "https://reeyuki.netlify.app/api/guestbook"
+DEFAULT_URL = "https://reeyuki-guestbook.reeyuki.workers.dev"
 SNIPPET_MAX = 130
 HTTP_TIMEOUT = 30
 MIN_DATETIME = datetime.min.replace(tzinfo=timezone.utc)
@@ -341,7 +341,7 @@ def run_selftest() -> int:
         print("FAIL default-token-path : got <" + default_path + ">")
         failures += 1
 
-    check("default-url", DEFAULT_URL, "https://reeyuki.netlify.app/api/guestbook")
+    check("default-url", DEFAULT_URL, "https://reeyuki-guestbook.reeyuki.workers.dev")
     check("http-status-401", ApiError("x", 401).status, 401)
 
     if sortable_date("2026-09-22T19:53:20.561Z") > sortable_date("not-a-date"):
